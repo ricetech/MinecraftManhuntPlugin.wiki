@@ -14,7 +14,7 @@ However, they can still play and help the Runners!
 - If all Runners become Eliminated, the Hunters win.
 - If the Runners complete their objective with at least 1 Runner surviving,
 the Runners win.
-- See the full list of rules in the [rules](./RULES_FULL.md) document.
+- See the full list of rules in the [[Full Rules]] page.
 - An extra feature of this plugin is that deaths and kills are automatically tracked.
   - You'll notice the Deaths counter in the sidebar of the screen.
   - Kills can be viewed by holding TAB - the number of kills a player has is displayed
@@ -118,7 +118,7 @@ If you want further clarification, check out the [[Full Rules]] page.
 If you're a server operator (or if you've been granted the `mmh.correction` permission),
 you have access to some commands that you can use to fix miscalculations in the game.
 
-See the [[Operator Commands|Commands]] section of the Commands documentation
+See the [[Operator Commands|Commands#operator commands]] section of the Commands documentation
 for more details on how to use these commands.
 
 ## Suggestions and Improvements
