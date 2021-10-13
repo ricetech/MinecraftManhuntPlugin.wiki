@@ -1,5 +1,3 @@
-# Commands
-
 This document contains a list of commands provided by the 
 [Minecraft Manhunt Plugin](https://github.com/ricetech/MinecraftManhuntPlugin) and how to use them.
 
