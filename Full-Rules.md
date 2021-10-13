@@ -1,5 +1,3 @@
-# Manhunt Rules
-
 This document outlines the rules that go with the game to be played using the 
 [Minecraft Manhunt Plugin](https://github.com/ricetech/MinecraftManhuntPlugin).
 
