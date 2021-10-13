@@ -1,5 +1,3 @@
-# How to Play
-
 This document is a quick start guide on how to play Manhunt using the
 [Minecraft Manhunt Plugin](https://github.com/ricetech/MinecraftManhuntPlugin).
 
