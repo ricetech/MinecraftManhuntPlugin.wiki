@@ -88,6 +88,7 @@ Only stop for resources when absolutely necessary.
   
 ### Hunters
 - You cannot do anything (including collect resources) during the head start period.
+- You have the power to track Runners. Runners (and Eliminated) CANNOT track you, but you can track them using `/track <name>`.
 - Try organizing your team so that each player is always tracking a different Runner.
   This can help you notice if a Runner is separated from the group, which you can
   play to your advantage.
