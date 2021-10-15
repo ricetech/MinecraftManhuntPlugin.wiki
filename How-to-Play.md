@@ -86,6 +86,11 @@ Only stop for resources when absolutely necessary.
 - Focus on collecting Blaze Rods from Nether Fortresses.
 - Focus on killing Endermen for Ender Pearls.
   - Finding a Warped Forest can make this easier since more Endermen spawn there.
+
+### Eliminated
+- If you're eliminated, your first job is to regroup with the surviving Runners since you won't be allowed to teleport.
+- While regrouping, you cannot distract or attack Hunters. You must be fighting alongside the Runners to engage Hunters.
+- See the [[ Full Rules ]] for what else you can and can't do.
   
 ### Hunters
 - You cannot do anything (including collect resources) during the head start period.
@@ -101,6 +106,7 @@ when deciding how many resources to collect.
 - During the day, always focus on catching up to the Runners.
 - Instead of chasing the Runner's Nether Portal, consider building your own if
 the Runners are far away.
+- Eliminated players cannot attack you if they aren't with the rest of the Runners. Likewise, you cannot attack them if they're trying to regroup. Once  they're with the Runners, they can attack and be attacked like Runners.
   
 ## Endgame
 
