@@ -49,6 +49,7 @@ This section is divided by team.
 
 ### General tips
 - If you get separated from your team, use `/track` to locate them.
+  - Remember - `/track` does NOT update your compass automatically. To update your compass, right-click while holding it.
 - During the day, your main focuses should be:
   - Regrouping with any separated teammates
   - Getting food
