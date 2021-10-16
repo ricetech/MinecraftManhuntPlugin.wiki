@@ -6,6 +6,8 @@ This document is a guide on how to play Manhunt using the [Minecraft Manhunt Plu
 - The Runners are trying to complete a Minecraft advancement before getting killed by the Hunters.
 - Runners who get killed by Hunters become Eliminated, and no longer contribute to the winning objective. However, they can still play and help the Runners!
 - Everyone has unlimited lives.
+- Everyone can track their teammates, but only Hunters can track opposing Runners/Eliminated players.
+- Everyone starts with no items apart from a Compass for tracking players.
 - If all Runners become Eliminated, the Hunters win.
 - If the Runners complete their objective with at least 1 Runner surviving, the Runners win.
 - An extra feature of this plugin is that deaths and kills are automatically tracked.
@@ -21,28 +23,34 @@ Here are some examples to start you off:
 - "Long version": Construct, activate and jump into an End Portal.
 - "Full speedrun version": Kill the Ender Dragon.
 
-## What happens if you die?
+## What happens if I die?
 
 If a player dies, the circumstances of the death determine what happen next:
+
+**NOTE:** "Natural causes" refers to any death not caused by another player. This includes:
+- Fall damage
+- Environmental damage, including fire, suffocation & lava
+- Neutral/Hostile mobs
 
 __No teleporting is allowed AND Runners are eliminated if a player:__
 
 - Dies to an attack by a member of the opposing team
 - Dies to an attack by a tamed mob belonging to a member of the opposing team
-- Dies to natural causes while running away from, or in combat with a member of the opposing team
-- Intentionally commits suicide in an attempt to escape a member of the opposing team
+- Dies to natural causes *by accident* while running away from, or in combat with a member of the opposing team
+- Dies to natural causes *intentionally* in an attempt to escape a member of the opposing team
 
 __No teleporting is allowed but Runners are NOT eliminated if a player:__
 
-- Intentionally commits suicide
+- Dying to natural causes *intentionally* while not in combat or running from a member of the opposing team
 
 __Players are allowed to teleport to a teammate if they__:
 
-- Die to natural causes as described above
+- Die to natural causes as described above without doing so intentionally
 
 __Players are allowed to teleport to a teammate AND have their inventory restored if they__:
 
 - Die as a result of server or client lag
+- Players can also get their inventory restored if the opposing team agrees to it.
 
 **NOTE:** If a player has no teammates to teleport to, they are allowed to teleport to the location of their death
 and are given invincibility for a set period of time (usually 25 seconds).
@@ -70,11 +78,15 @@ This section is divided by team.
 - If you get lost in The Nether, you can use `/trackportal` to find your way back to your Nether Portal.
 
 ### Runners
+- **Your goal is to complete the objective decided on before the game starts without each member of your team dying (being eliminated) to the Hunters.**
+  - The Hunters can track your rough location, so you are always on the run.
+  - Hunters know what direction you're in, roughly how far away you are and roughly how far above or below you are.'
+  - Only 1 Runner needs to survive long enough to complete the objective to win.
 - You'll have a head start before the Hunters can come after you.
-- During the head start period, aim to collect enough wood to make some tools.
+- During the head start period, aim to collect enough wood to make some tools, or a boat if you're near water.
 - Seek out any structures such as villages close to spawn - they can contain valuable supplies.
   - Make sure to not spend too much time near the start area - try to get away soon to
-    avoid the hunters.
+    avoid dying early to the hunters.
 - During the day, always work on increasing the distance gap with the Hunters. Only stop for resources when absolutely necessary.
 - During both day and night, work on building a Nether Portal once you have
   or almost have enough supplies to survive in The Nether.
@@ -86,14 +98,27 @@ This section is divided by team.
   - Once you find a fortress, search north-south to find more.
 - Focus on collecting Blaze Rods from Nether Fortresses.
 - Focus on killing Endermen for Ender Pearls.
-  - Finding a Warped Forest can make this easier since more Endermen spawn there.
+  - Finding a Warped Forest biome can make this easier since more Endermen spawn there.
+- If you die to a Hunter, you become Eliminated. See [What happens if I die?](#What happens if I die?) for details on what types of dying count towards Elimination.
+- If all Runners become Eliminated, you lose.
 
 ### Eliminated
 - If you're eliminated, your first job is to regroup with the surviving Runners since you won't be allowed to teleport.
+- You still count as a member of the Runners team - meaning you can track each other.
 - While regrouping, you cannot distract or attack Hunters. You must be fighting alongside the Runners to engage Hunters.
-- See the [[ Full Rules ]] for what else you can and can't do.
+- Nothing happens in the context of winning or losing the game if you die while already Eliminated.
+- You **cannot** directly contribute to the game objective. Here are some examples:
+  - If the objective is to kill the Ender Dragon, Eliminated players cannot attack the Ender Dragon, Endermen in the Overworld/The Nether or collect Ender Pearls/Eyes of Ender. They can, however, attack Endermen in The End.
+  - If the objective is to acquire a Blaze Rod, Eliminated players cannot attack Blazes or carry Blaze Rods to a
+  surviving Runner.
+- You can still contribute in other ways provided you don't contribute to the objective itself.
+  Here are some examples of permitted actions:
+  - Fighting Hunters (as long as you're with the surviving Runners)
+  - Collecting, crafting and smelting resources for yourself or for Runners
+  - Communicating with Runners
   
 ### Hunters
+- **Your goal is to eliminate all of the Runners by killing each of them at least once before they can complete their objective.**
 - You cannot do anything (including collect resources) during the head start period.
 - You have the power to track Runners. Runners (and Eliminated) CANNOT track you, but you can track them using `/track <name>`.
 - Try organizing your team so that each player is always tracking a different Runner. This can help you notice if a Runner is separated from the group, which you can play to your advantage.
