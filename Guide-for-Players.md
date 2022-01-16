@@ -22,38 +22,6 @@ Here are some examples to start you off:
 - "Short version": Acquire a Blaze Rod by killing a blaze. Blaze rods acquired from other places like chests don't count.
 - "Long version": Construct, activate and jump into an End Portal.
 - "Full speedrun version": Kill the Ender Dragon.
-
-## What happens if I die?
-
-If a player dies, the circumstances of the death determine what happen next:
-
-**NOTE:** "Natural causes" refers to any death not caused by another player. This includes:
-- Fall damage
-- Environmental damage, including fire, suffocation & lava
-- Neutral/Hostile mobs
-
-__No teleporting is allowed AND Runners are eliminated if a player:__
-
-- Dies to an attack by a member of the opposing team
-- Dies to an attack by a tamed mob belonging to a member of the opposing team
-- Dies to natural causes *by accident* while running away from, or in combat with a member of the opposing team
-- Dies to natural causes *intentionally* in an attempt to escape a member of the opposing team
-
-__No teleporting is allowed but Runners are NOT eliminated if a player:__
-
-- Dies to natural causes *intentionally* while not in combat or running from a member of the opposing team
-
-__Players are allowed to teleport to a teammate if they__:
-
-- Die to natural causes *by accident* while not in combat or running away from a member of the opposing team
-
-__Players are allowed to teleport to a teammate AND have their inventory restored if they__:
-
-- Die as a result of server or client lag
-- Players can also get their inventory restored if the opposing team agrees to it.
-
-**NOTE:** If a player has no teammates to teleport to, they are allowed to teleport to the location of their death
-and are given invincibility for a set period of time (usually 25 seconds).
     
 ## During the Game
 
@@ -136,6 +104,38 @@ This section is divided by team.
   - The Runners achieve their objective (Runners Win)
   - All of the Runners become Eliminated (Hunters Win)
 - The game will end automatically if the Hunters win. However, if the Runners win, you will need to use the `/stopgame` command as the plugin can't detect achievements yet.
+
+## What happens if I die?
+
+If a player dies, the circumstances of the death determine what happen next:
+
+**NOTE:** "Natural causes" refers to any death not caused by another player. This includes:
+- Fall damage
+- Environmental damage, including fire, suffocation & lava
+- Neutral/Hostile mobs
+
+__No teleporting is allowed AND Runners are eliminated if a player:__
+
+- Dies to an attack by a member of the opposing team
+- Dies to an attack by a tamed mob belonging to a member of the opposing team
+- Dies to natural causes *by accident* while running away from, or in combat with a member of the opposing team
+- Dies to natural causes *intentionally* in an attempt to escape a member of the opposing team
+
+__No teleporting is allowed but Runners are NOT eliminated if a player:__
+
+- Dies to natural causes *intentionally* while not in combat or running from a member of the opposing team
+
+__Players are allowed to teleport to a teammate if they__:
+
+- Die to natural causes *by accident* while not in combat or running away from a member of the opposing team
+
+__Players are allowed to teleport to a teammate AND have their inventory restored if they__:
+
+- Die as a result of server or client lag
+- Players can also get their inventory restored if the opposing team agrees to it.
+
+**NOTE:** If a player has no teammates to teleport to, they are allowed to teleport to the location of their death
+and are given invincibility for a set period of time (usually 25 seconds).
 
 ## Other Rules
 
