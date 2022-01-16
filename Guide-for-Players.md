@@ -99,7 +99,7 @@ This section is divided by team.
 - Focus on collecting Blaze Rods from Nether Fortresses.
 - Focus on killing Endermen for Ender Pearls.
   - Finding a Warped Forest biome can make this easier since more Endermen spawn there.
-- If you die to a Hunter, you become Eliminated. See [What happens if I die?](#What-happens-if-I-die?) for details on what types of dying count towards Elimination.
+- If you die to a Hunter, you become Eliminated. See [What happens if I die?](#what-happens-if-i-die) for details on what types of dying count towards Elimination.
 - If all Runners become Eliminated, you lose.
 
 ### Eliminated
