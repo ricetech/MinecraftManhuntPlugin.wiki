@@ -59,26 +59,40 @@ Here are some examples to start you off:
 
 ## Handling Deaths
 
-If a player dies, the circumstances of the death determine what happen next:
+If a player dies, the circumstances of the death determine what happen next.
 
-__No teleporting is allowed AND Runners are eliminated if a player:__
+If the plugin detects that you died to a player (Case 1 below), you will have to restart from spawn. If you are a Runner, you will automatically be eliminated.
 
-- Dies to an attack by a member of the opposing team
-- Dies to an attack by a tamed mob belonging to a member of the opposing team
-- Dies to natural causes while running away from, or in combat with a member of the opposing team
-- Intentionally commits suicide in an attempt to escape a member of the opposing team
+If the plugin isn't sure of how you died, it will send you a chat message asking you to confirm how you died.
+- Click on [Player] if your death matches Case 1
+- Click on [Intentional] if your death matches Case 2
+- Click on [Natural Causes] if your death matches Cases 3 or 4
 
-__No teleporting is allowed but Runners are NOT eliminated if a player:__
+**NOTE:** "Natural causes" refers to any death not caused by another player. This includes:
+- Fall damage
+- Environmental damage, including fire, suffocation & lava
+- Neutral/Hostile mobs
 
-- Intentionally commits suicide
+__Case 1: No teleporting is allowed AND Runners ARE eliminated if a player:__
 
-__Players are allowed to teleport to a teammate if they__:
+- Dies to an attack by another player
+- Dies to an attack by a tamed mob belonging to another player
+- Dies to natural causes *by accident* while running away from, or in combat with a member of the opposing team
+- Dies to natural causes *intentionally* while running away from, or in combat with a member of the opposing team
+- NOTE: Runners will be Eliminated even if they were killed by a teammate!
 
-- Die to natural causes as described above
+__Case 2: No teleporting is allowed but Runners are NOT eliminated if a player:__
 
-__Players are allowed to teleport to a teammate AND have their inventory restored if they__:
+- Dies to natural causes *intentionally* while NOT in combat or running from a member of the opposing team
+
+__Case 3: Players are allowed to teleport to a teammate (Runners are NOT eliminated) if they__:
+
+- Die to natural causes *by accident* while not in combat or running away from a member of the opposing team
+
+__Case 4: Players are allowed to teleport to a teammate (Runners are NOT eliminated) AND have their inventory restored if they__:
 
 - Die as a result of server or client lag
+- Players can also get their inventory restored if the opposing team agrees to it.
 
 **NOTE:** If a player has no teammates to teleport to, they are allowed to teleport to the location of their death
 and are given invincibility for a set period of time (usually 25 seconds).
