@@ -3,7 +3,7 @@ This document is a guide on how to play Manhunt using the [Minecraft Manhunt Plu
 ## Game Intro
 
 - Two teams of players face each other - Runners and Hunters.
-- The Runners are trying to complete a Minecraft advancement before getting killed by the Hunters.
+- The Runners are trying to complete a Minecraft advancement before getting killed by the Hunters (further information below).
 - Runners who get killed by Hunters become Eliminated, and no longer contribute to the winning objective. However, they can still play and help the Runners!
 - Everyone has unlimited lives.
 - Everyone can track their teammates, but only Hunters can track opposing Runners/Eliminated players.
@@ -19,9 +19,16 @@ This document is a guide on how to play Manhunt using the [Minecraft Manhunt Plu
 You can play Manhunt with any achievement/advancement set as the goal for the Runners.
 Here are some examples to start you off:
 
-- "Short version": Acquire a Blaze Rod by killing a blaze. Blaze rods acquired from other places like chests don't count.
+- "Short version": Acquire a Blaze Rod by killing a Blaze. Blaze rods acquired from other places like chests don't count.
 - "Long version": Construct, activate and jump into an End Portal.
 - "Full speedrun version": Kill the Ender Dragon.
+
+## Before the game
+
+One player will need to take on the role of Game Manager to manage the game (usually a server operator).
+
+The Game Manager can still participate as a normal player but they will have the additional responsibility of fixing any anomalies that occur during the game.
+The assigned Game Manager should read the [[Guide for Game Managers|Guide for Game Managers]] in addition to this guide. Other players don't need to read that guide.
     
 ## During the Game
 
@@ -29,7 +36,7 @@ This section is divided by team.
 
 ### All teams
 - Only collect & craft what you need! Many players spend too much time on collecting resources and crafting tools that they don't end up using during the game.
-- If you get separated from your team, use `/track` to locate them.
+- If you get separated from your team, use `/track` to locate one of your teammates so you can regroup.
   - Remember - `/track` does NOT update your compass automatically. To update your compass, right-click while holding it.
 - During the day, your main focuses should be:
   - Regrouping with any separated teammates
@@ -56,6 +63,7 @@ This section is divided by team.
   - Make sure to not spend too much time near the start area - try to get away soon to
     avoid dying early to the hunters.
 - During the day, always work on increasing the distance gap with the Hunters. Only stop for resources when absolutely necessary.
+  - Boats are a fast and cheap way to create a gap with the Hunters.
 - During both day and night, work on building a Nether Portal once you have
   or almost have enough supplies to survive in The Nether.
   - Either find a lava pool to build one from, or a ruined portal.
@@ -74,6 +82,7 @@ This section is divided by team.
 - If you're eliminated, your first job is to regroup with the surviving Runners since you won't be allowed to teleport.
 - You still count as a member of the Runners team - meaning you can track each other.
 - While regrouping, you cannot distract or attack Hunters. You must be fighting alongside the Runners to engage Hunters.
+  - Likewise, Hunters cannot attack you unless you are with the Runners.
 - Nothing happens in the context of winning or losing the game if you die while already Eliminated.
 - You **cannot** directly contribute to the game objective. Here are some examples:
   - If the objective is to kill the Ender Dragon, Eliminated players cannot attack the Ender Dragon, Endermen in the Overworld/The Nether or collect Ender Pearls/Eyes of Ender. They can, however, attack Endermen in The End.
@@ -86,7 +95,7 @@ This section is divided by team.
   - Communicating with Runners
   
 ### Hunters
-- **Your goal is to eliminate all of the Runners by killing each of them at least once before they can complete their objective.**
+- **Your goal is to eliminate all of the Runners by killing (eliminating) each of them at least once before they can complete their objective.**
 - You cannot do anything (including collect resources) during the head start period.
 - You have the power to track Runners. Runners (and Eliminated) CANNOT track you, but you can track them using `/track <name>`.
 - Try organizing your team so that each player is always tracking a different Runner. This can help you notice if a Runner is separated from the group, which you can play to your advantage.
@@ -103,33 +112,40 @@ This section is divided by team.
 - The game ends if:
   - The Runners achieve their objective (Runners Win)
   - All of the Runners become Eliminated (Hunters Win)
-- The game will end automatically if the Hunters win. However, if the Runners win, you will need to use the `/stopgame` command as the plugin can't detect achievements yet.
 
 ## What happens if I die?
 
-If a player dies, the circumstances of the death determine what happen next:
+If a player dies, the circumstances of the death determine what happen next.
+
+If the plugin detects that you died to a player (Case 1 below), you will have to restart from spawn. If you are a Runner, you will automatically be eliminated.
+
+If the plugin isn't sure of how you died, it will send you a chat message asking you to confirm how you died.
+- Click on [Player] if your death matches Case 1
+- Click on [Intentional] if your death matches Case 2
+- Click on [Natural Causes] if your death matches Cases 3 or 4
 
 **NOTE:** "Natural causes" refers to any death not caused by another player. This includes:
 - Fall damage
 - Environmental damage, including fire, suffocation & lava
 - Neutral/Hostile mobs
 
-__No teleporting is allowed AND Runners are eliminated if a player:__
+__Case 1: No teleporting is allowed AND Runners ARE eliminated if a player:__
 
-- Dies to an attack by a member of the opposing team
-- Dies to an attack by a tamed mob belonging to a member of the opposing team
+- Dies to an attack by another player
+- Dies to an attack by a tamed mob belonging to another player
 - Dies to natural causes *by accident* while running away from, or in combat with a member of the opposing team
-- Dies to natural causes *intentionally* in an attempt to escape a member of the opposing team
+- Dies to natural causes *intentionally* while running away from, or in combat with a member of the opposing team
+- NOTE: Runners will be Eliminated even if they were killed by a teammate!
 
-__No teleporting is allowed but Runners are NOT eliminated if a player:__
+__Case 2: No teleporting is allowed but Runners are NOT eliminated if a player:__
 
-- Dies to natural causes *intentionally* while not in combat or running from a member of the opposing team
+- Dies to natural causes *intentionally* while NOT in combat or running from a member of the opposing team
 
-__Players are allowed to teleport to a teammate if they__:
+__Case 3: Players are allowed to teleport to a teammate (Runners are NOT eliminated) if they__:
 
 - Die to natural causes *by accident* while not in combat or running away from a member of the opposing team
 
-__Players are allowed to teleport to a teammate AND have their inventory restored if they__:
+__Case 4: Players are allowed to teleport to a teammate (Runners are NOT eliminated) AND have their inventory restored if they__:
 
 - Die as a result of server or client lag
 - Players can also get their inventory restored if the opposing team agrees to it.
@@ -162,12 +178,6 @@ and are given invincibility for a set period of time (usually 25 seconds).
   ignore each other and proceed directly back towards their teammates or to collecting resources.
   - Players taking advantage of this rule should not exploit it. Do not distract the other player and make a hasty
   effort to return to your teammates, stopping only if you need resources or food.
-  
-## For Operators
-
-If you're a server operator (or if you've been granted the `mmh.correction` permission), you have access to some commands that you can use to fix miscalculations in the game.
-
-See the [[Operator Commands|Commands#operator commands]] section of the Commands documentation for more details on how to use these commands.
 
 ## Suggestions and Improvements
 
