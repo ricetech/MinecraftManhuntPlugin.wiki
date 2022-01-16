@@ -41,11 +41,11 @@ __No teleporting is allowed AND Runners are eliminated if a player:__
 
 __No teleporting is allowed but Runners are NOT eliminated if a player:__
 
-- Dying to natural causes *intentionally* while not in combat or running from a member of the opposing team
+- Dies to natural causes *intentionally* while not in combat or running from a member of the opposing team
 
 __Players are allowed to teleport to a teammate if they__:
 
-- Die to natural causes as described above without doing so intentionally
+- Die to natural causes *by accident* while not in combat or running away from a member of the opposing team
 
 __Players are allowed to teleport to a teammate AND have their inventory restored if they__:
 
