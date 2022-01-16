@@ -80,7 +80,7 @@ This section is divided by team.
 ### Runners
 - **Your goal is to complete the objective decided on before the game starts without each member of your team dying (being eliminated) to the Hunters.**
   - The Hunters can track your rough location, so you are always on the run.
-  - Hunters know what direction you're in, roughly how far away you are and roughly how far above or below you are.'
+  - Hunters know what direction you're in, roughly how far away you are and roughly how far above or below you are.
   - Only 1 Runner needs to survive long enough to complete the objective to win.
 - You'll have a head start before the Hunters can come after you.
 - During the head start period, aim to collect enough wood to make some tools, or a boat if you're near water.
