@@ -2,7 +2,7 @@ This document contains a list of commands provided by the
 [Minecraft Manhunt Plugin](https://github.com/ricetech/MinecraftManhuntPlugin) and how to use them.
 
 For more information on how to use these commands in the context of the game,
-check out [[How to Play]].
+check out [[Guide for Players]] and [[Guide for Game Managers]].
 
 ## Permissions
 
