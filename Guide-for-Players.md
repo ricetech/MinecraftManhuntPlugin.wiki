@@ -29,6 +29,12 @@ One player will need to take on the role of Game Manager to manage the game (usu
 
 The Game Manager can still participate as a normal player but they will have the additional responsibility of fixing any anomalies that occur during the game.
 The assigned Game Manager should read the [[Guide for Game Managers|Guide for Game Managers]] in addition to this guide. Other players don't need to read that guide.
+
+The rest of the pre-game process is as follows:
+- Depending on what the Game Manager decides, the teams will either be randomized (requiring no action from you) or you will be asked to select a team by clicking a chat message.
+- You can mess around as much (or as little) as you want before the game starts since your health, hunger, exhaustion, advancements, XP and inventory will get reset before the game starts. However:
+  - Do not explore the world as this would give you an unfair advantage.
+  - Do not break blocks or open chests.
     
 ## During the Game
 
