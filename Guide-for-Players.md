@@ -187,6 +187,6 @@ and are given invincibility for a set period of time (usually 25 seconds).
 
 ## Suggestions and Improvements
 
-These instructions are only a guideline - feel free to modify them to suit your playstyle.
+These instructions and rules are only a guideline - feel free to modify them to suit your playstyle.
 
-If you have a suggestion for an improvement or modification to these instructions, feel free to [open an issue](https://github.com/ricetech/MinecraftManhuntPlugin/issues/new) and flag it with the "Documentation" label.
+If you have a suggestion for an improvement or modification to this guide, feel free to [open an issue](https://github.com/ricetech/MinecraftManhuntPlugin/issues/new) and flag it with the "Documentation" label.
